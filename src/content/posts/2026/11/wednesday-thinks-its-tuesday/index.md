@@ -7,7 +7,7 @@ author:
   name: "Paul"
   role: "Author"
 featured: false
-draft: true
+draft: false
 ---
 
 Ran a day late with the jab this week. Normally it's Tuesday, this time it didn't happen until Wednesday. And right on cue, Wednesday started behaving like it was the day after injection day — stomach churning, gurgling away, the usual.

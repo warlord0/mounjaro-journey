@@ -7,7 +7,7 @@ author:
   name: "Paul"
   role: "Author"
 featured: false
-draft: true
+draft: false
 ---
 
 Stuck at 14 st 3 lb. Can't seem to push past it, and more Mounjaro isn't the answer — I'm not about to go back up to 5 mg after what that did to me last time.
