@@ -7,7 +7,7 @@ author:
   name: "Paul"
   role: "Author"
 featured: false
-draft: true
+draft: false
 ---
 
 Start of celebration season, as far as I'm concerned. We ended up out for lunch yesterday, completely unplanned — turned out our sons were off work, and so were we, so a pub lunch happened instead of whatever we were meant to be doing. I'd already had a bacon batch for breakfast, then a three-bean chilli with half-and-half chips and rice, and a pint of Guinness. Honestly, I could have happily stayed for the afternoon and kept drinking.
