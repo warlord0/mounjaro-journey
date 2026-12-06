@@ -7,7 +7,7 @@ author:
   name: "Paul"
   role: "Author"
 featured: false
-draft: true
+draft: false
 ---
 
 Milestone day. 13 st 13 lb. Doesn't sound like much written down, but it means the 14 is gone — I'm under fourteen stone for the first time in this whole process.
