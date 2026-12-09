@@ -7,7 +7,7 @@ author:
   name: "Paul"
   role: "Author"
 featured: false
-draft: true
+draft: false
 ---
 
 December's arrived, and with it the usual suspects: rum-laden mince pies, brandy butter, Christmas pudding. Knew this lot was coming — always figured they'd be the things least likely to bow to Mounjaro. Had one tonight. Fecking awesome. Box still has four left, and I could quite happily demolish the lot. Didn't, though.
