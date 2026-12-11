@@ -27,7 +27,7 @@ export const siteConfig = {
  * resets — the counter recalculates itself from here, no rebuild needed
  * for the number to keep climbing day to day.
  */
-export const lastKitKatDate = "2026-09-01";
+export const lastKitKatDate = "2026-12-11";
 
 /** Header navigation. Add or remove entries freely; the header renders them in order. */
 export const navigation = [
