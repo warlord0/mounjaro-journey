@@ -2,7 +2,7 @@
 title: 'Tuesday Turbulence Gets a Plus One'
 excerpt: "Friday injection, Tuesday eruption — same pattern as always, nearly six months running. This week it had company: the wife came down with vomiting and diarrhoea too, and between us we couldn't tell where Mounjaro ended and food poisoning began."
 category: "Side Effects & Dosing"
-date: '2026-12-12'
+date: '2026-12-15'
 author:
   name: "Paul"
   role: "Author"
