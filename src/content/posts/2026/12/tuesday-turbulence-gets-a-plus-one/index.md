@@ -7,7 +7,7 @@ author:
   name: "Paul"
   role: "Author"
 featured: false
-draft: false
+draft: true
 ---
 
 Eggy burps, then wind, then rain. Must be Tuesday. Friday injection, Tuesday eruption — the pattern's practically got a schedule of its own by now: unremarkable Saturday through Monday, sulphurous awakening Tuesday morning, wind and rain through the day, back to normal by evening. Nearly six months in, still on 2.5 mg, and it hasn't let up once.
