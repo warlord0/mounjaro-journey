@@ -7,7 +7,7 @@ author:
   name: "Paul"
   role: "Author"
 featured: false
-draft: true
+draft: false
 ---
 
 13 st 12 lb today. Slowly moving, but moving. Not bad at all for holiday season — I was half expecting things to have stalled by now, not nudged further down.
